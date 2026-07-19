@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="The ACI Student Chapter at the Islamic University of Technology — events, achievements, and the working record of a student concrete society.">
+<meta name="color-scheme" content="light">
+<title>ACI Student Chapter · IUT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,500;6..72,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+/* Hallmark · genre: editorial · macrostructure: Marquee Hero · theme: Newsprint · enrichment: none · nav: N6 · footer: Ft4
+ * contrast: pass (40–41) · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48) · responsive: pass (49) · icons: pass (30) · mobile: pass (34, 49, 50–57)
+ * Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V5 */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { overflow-x: clip; }
+body {
+  overflow-x: clip;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.6;
+}
+img, svg { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+a { color: var(--color-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+a:active, summary:active { color: var(--color-accent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+
+.skip {
+  position: absolute; left: var(--page-gutter); top: -100%;
+  background: var(--color-ink); color: var(--color-paper);
+  padding: var(--space-xs) var(--space-md); text-decoration: none; white-space: nowrap;
+}
+.skip:focus-visible { top: var(--space-xs); }
+
+.wrap { max-width: var(--page-max); margin-inline: auto; padding-inline: var(--page-gutter); }
+.measure { max-width: 65ch; }
+.muted { color: var(--color-muted); }
+.mono {
+  font-family: var(--font-outlier);
+  font-size: var(--text-sm);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+/* ===== N6 · Newspaper masthead ===== */
+.mast { text-align: center; padding: var(--space-lg) var(--page-gutter) 0; }
+.mast-line { margin-bottom: var(--space-xs); }
+.mast-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.mast-nav ul {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: var(--space-xs) var(--space-lg);
+  margin-top: var(--space-sm);
+}
+.mast-nav a {
+  font-weight: 600; font-size: var(--text-sm);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  text-decoration: none; white-space: nowrap;
+  padding: var(--space-xs) var(--space-2xs);
+}
+.mast-nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 2px; }
+.mast-menu { display: none; }
+.mast-rule {
+  border: 0; height: 6px; margin-top: var(--space-sm);
+  border-top: var(--rule-thick) solid var(--color-ink);
+  border-bottom: var(--rule-hair) solid var(--color-ink);
+}
+@media (max-width: 40rem) {
+  .mast-nav { display: none; }
+  .mast-menu { display: block; margin-top: var(--space-sm); }
+  .mast-menu summary {
+    list-style: none; cursor: pointer; display: inline-block;
+    padding: var(--space-sm) var(--space-lg); min-height: 44px;
+    font-family: var(--font-body); font-weight: 600; font-size: var(--text-sm);
+    letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .mast-menu summary::-webkit-details-marker { display: none; }
+  .mast-menu ul { display: grid; gap: var(--space-2xs); padding-bottom: var(--space-sm); }
+  .mast-menu a {
+    display: block; padding: var(--space-sm); text-decoration: none;
+    font-weight: 600; font-size: var(--text-sm); letter-spacing: 0.08em; text-transform: uppercase;
+    white-space: nowrap;
+  }
+}
+
+/* ===== H1 · Marquee hero — statement fills the fold, nothing else ===== */
+.marquee {
+  min-height: 72dvh;
+  display: grid; align-content: end;
+  padding: var(--space-xl) var(--page-gutter) var(--space-2xl);
+  max-width: var(--page-max); margin-inline: auto;
+}
+.marquee h1 {
+  font-size: var(--text-display);
+  font-weight: 300;
+  line-height: 1.02;
+  max-width: 14ch;
+}
+.rule-thick {
+  border: 0; border-top: var(--rule-thick) solid var(--color-ink);
+  margin-inline: var(--page-gutter);
+  max-width: var(--page-max); margin-inline: auto;
+  width: calc(100% - 2 * var(--page-gutter));
+}
+
+/* ===== S2 · Hanging section heads ===== */
+.head-hang { padding-block: var(--space-3xl) var(--space-lg); }
+.head-hang h2 { font-size: var(--text-2xl); font-weight: 800; }
+.head-hang .lede { margin-top: var(--space-xs); max-width: 55ch; }
+
+section { padding-bottom: var(--space-2xl); }
+section + section { border-top: var(--rule-hair) solid var(--color-rule); }
+
+/* ===== About — asymmetric 7/4 prose + marginalia ===== */
+.about-grid { display: grid; gap: var(--space-xl); }
+.about-grid p + p { margin-top: var(--space-md); }
+.facts { font-size: var(--text-sm); }
+.facts div {
+  border-top: var(--rule-hair) solid var(--color-rule);
+  padding-block: var(--space-sm);
+  display: flex; justify-content: space-between; gap: var(--space-md);
+}
+.facts dt { font-weight: 600; }
+.facts dd { text-align: right; }
+@media (min-width: 60rem) {
+  .about-grid { grid-template-columns: 7fr 4fr; gap: var(--space-2xl); }
+}
+
+/* ===== F3 · Events as a tabular listing ===== */
+.calendar { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.calendar caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.calendar tr { border-top: var(--rule-hair) solid var(--color-rule); }
+.calendar tr:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.calendar th, .calendar td { padding: var(--space-sm) var(--space-md) var(--space-sm) 0; vertical-align: top; text-align: left; }
+.calendar th { font-family: var(--font-display); font-weight: 500; font-size: var(--text-md); line-height: 1.3; white-space: normal; }
+.calendar td { font-size: var(--text-sm); }
+.calendar .cadence { white-space: nowrap; }
+.table-note { margin-top: var(--space-sm); font-size: var(--text-sm); }
+@media (max-width: 40rem) {
+  .calendar, .calendar tbody, .calendar tr, .calendar th, .calendar td { display: block; }
+  .calendar th, .calendar td { padding-right: 0; }
+  .calendar th { padding-bottom: var(--space-2xs); }
+  .calendar td { padding-top: 0; padding-bottom: var(--space-2xs); }
+  .calendar td:last-child { padding-bottom: var(--space-md); }
+}
+
+/* ===== Achievements — honest empty state, not fake trophies ===== */
+.notice {
+  border-top: var(--rule-hair) solid var(--color-rule);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  padding-block: var(--space-lg);
+  max-width: 55ch;
+}
+.notice p + p { margin-top: var(--space-xs); }
+
+/* ===== Gallery — labelled placeholder plates ===== */
+.plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+.plates figure {
+  aspect-ratio: 4 / 3;
+  background: var(--color-paper-2);
+  border: var(--rule-hair) dashed var(--color-rule);
+  display: grid; place-content: center;
+}
+.plates figcaption { font-size: var(--text-sm); }
+@media (min-width: 60rem) { .plates { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ===== T1 · Pull-quote with marginalia ===== */
+.panel-grid { display: grid; gap: var(--space-xl); }
+.panel-grid blockquote {
+  font-family: var(--font-display);
+  font-weight: 500; font-style: normal;
+  font-size: var(--text-xl); line-height: 1.25;
+  letter-spacing: -0.01em;
+  max-width: 24ch;
+}
+.panel-grid blockquote::before { content: ""; display: block; width: var(--space-xl); border-top: var(--rule-thick) solid var(--color-accent); margin-bottom: var(--space-md); }
+.roles { font-size: var(--text-sm); }
+.roles div { border-top: var(--rule-hair) solid var(--color-rule); padding-block: var(--space-sm); display: flex; justify-content: space-between; gap: var(--space-md); }
+.roles dt { font-weight: 600; }
+.roles-note { margin-top: var(--space-sm); font-size: var(--text-sm); }
+@media (min-width: 60rem) { .panel-grid { grid-template-columns: 8fr 3fr; gap: var(--space-2xl); } }
+
+/* ===== Verification ===== */
+.verify p { max-width: 55ch; }
+.verify p + p { margin-top: var(--space-md); }
+.link-cta { font-weight: 600; white-space: nowrap; }
+.link-cta:hover { color: var(--color-accent); }
+
+/* ===== FAQ — native disclosure, no animation (print metaphor) ===== */
+.faq { max-width: 65ch; }
+.faq details { border-top: var(--rule-hair) solid var(--color-rule); }
+.faq details:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.faq summary {
+  list-style: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md);
+  padding-block: var(--space-md);
+  font-family: var(--font-display); font-weight: 500; font-size: var(--text-md);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--color-accent); font-family: var(--font-body); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding-bottom: var(--space-md); max-width: 60ch; }
+
+/* ===== Ft4 · Dense colophon ===== */
+.colophon {
+  border-top: var(--rule-thick) solid var(--color-ink);
+  margin-top: var(--space-3xl);
+  padding: var(--space-xl) var(--page-gutter) var(--space-2xl);
+}
+.colophon-inner {
+  max-width: var(--page-max); margin-inline: auto;
+  font-family: var(--font-outlier);
+  font-size: var(--text-sm); line-height: 1.8;
+  max-width: 72ch;
+}
+.colophon a { white-space: nowrap; }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<!-- N6 · Newspaper masthead -->
+<header class="mast">
+  <p class="mast-line mono muted">A student chapter of the American Concrete Institute · Islamic University of Technology</p>
+  <p class="mast-name" role="heading" aria-level="1">ACI Student Chapter</p>
+  <nav class="mast-nav" aria-label="Primary">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#colophon">Contact</a></li>
+    </ul>
+  </nav>
+  <details class="mast-menu">
+    <summary>Menu</summary>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#colophon">Contact</a></li>
+    </ul>
+  </details>
+  <hr class="mast-rule" aria-hidden="true">
+</header>
+
+<main id="content">
+
+  <!-- H1 · Marquee — the statement is the fold -->
+  <section class="marquee" aria-label="Motto">
+    <h1>Engage, Explore, Excel.</h1>
+  </section>
+  <hr class="rule-thick" aria-hidden="true">
+
+  <div class="wrap">
+
+    <section id="about" aria-labelledby="about-h">
+      <header class="head-hang">
+        <h2 id="about-h">About the chapter</h2>
+      </header>
+      <div class="about-grid">
+        <div class="measure">
+          <p>The American Concrete Institute has organised engineers around one material since 1905. This chapter is IUT's seat at that table — a student-run society in the Department of Civil &amp; Environmental Engineering that puts members in front of the material itself: in seminars, in laboratories, on plant floors, and in national competitions.</p>
+          <p>The work is practical. Members organise the events, run the competitions, and keep the record you are reading. What the chapter learns, it teaches; what it wins, it posts here.</p>
+        </div>
+        <dl class="facts muted" aria-label="Chapter facts">
+          <div><dt>Affiliation</dt><dd>American Concrete Institute</dd></div>
+          <div><dt>Host</dt><dd>Dept. of Civil &amp; Environmental Engineering</dd></div>
+          <div><dt>Founded</dt><dd>— to confirm</dd></div>
+          <div><dt>Members</dt><dd>— to confirm</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="events" aria-labelledby="events-h">
+      <header class="head-hang">
+        <h2 id="events-h">The calendar</h2>
+        <p class="lede muted">Seminars, tours, and competitions — the working year of the chapter.</p>
+      </header>
+      <table class="calendar">
+        <caption>Chapter events and their cadence</caption>
+        <tbody>
+          <tr>
+            <th scope="row">Seminars &amp; webinars</th>
+            <td>Talks from faculty and practising engineers on concrete materials, design, and construction.</td>
+            <td class="cadence muted">recurring</td>
+          </tr>
+          <tr>
+            <th scope="row">Technical tour</th>
+            <td>A site visit — a batching plant, an active project, or a materials laboratory.</td>
+            <td class="cadence muted">annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Concrete olympiad</th>
+            <td>A knowledge competition open across the department.</td>
+            <td class="cadence muted">annual</td>
+          </tr>
+          <tr>
+            <th scope="row">National concrete fest</th>
+            <td>Competitions, keynotes, and workshops with chapters from across the country.</td>
+            <td class="cadence muted">flagship</td>
+          </tr>
+          <tr>
+            <th scope="row">Solution competition</th>
+            <td>Teams design a practical engineering fix and defend it before judges.</td>
+            <td class="cadence muted">annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Charity &amp; outreach</th>
+            <td>Fundraising and education work in the surrounding community.</td>
+            <td class="cadence muted">ongoing</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note muted">Placeholder listings — the chapter's dated calendar replaces these as events are announced.</p>
+    </section>
+
+    <section id="achievements" aria-labelledby="ach-h">
+      <header class="head-hang">
+        <h2 id="ach-h">Achievements</h2>
+      </header>
+      <div class="notice">
+        <p>No records posted yet.</p>
+        <p class="muted">Honours earned at competitions and from ACI are published here, dated, as they happen — nothing listed that wasn't won. Won something? Tell the web team.</p>
+      </div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gal-h">
+      <header class="head-hang">
+        <h2 id="gal-h">In pictures</h2>
+      </header>
+      <div class="plates">
+        <figure><figcaption class="muted">Photograph to place</figcaption></figure>
+        <figure><figcaption class="muted">Photograph to place</figcaption></figure>
+        <figure><figcaption class="muted">Photograph to place</figcaption></figure>
+        <figure><figcaption class="muted">Photograph to place</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="panel" aria-labelledby="panel-h">
+      <header class="head-hang">
+        <h2 id="panel-h">From the panel</h2>
+      </header>
+      <div class="panel-grid">
+        <blockquote>
+          <p>A chapter is the record of its members' work. Join it, and add a line.</p>
+        </blockquote>
+        <div>
+          <dl class="roles muted" aria-label="Chapter panel">
+            <div><dt>Faculty adviser</dt><dd>name to publish</dd></div>
+            <div><dt>President</dt><dd>name to publish</dd></div>
+            <div><dt>General secretary</dt><dd>name to publish</dd></div>
+          </dl>
+          <p class="roles-note muted">Messages from the panel will run in this column.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="verify" class="verify" aria-labelledby="verify-h">
+      <header class="head-hang">
+        <h2 id="verify-h">Verification</h2>
+      </header>
+      <p>ACI lists every student chapter in good standing. Check this one at the source, not on our word alone.</p>
+      <p><a class="link-cta" href="https://www.concrete.org">Verify the chapter at concrete.org&nbsp;→</a></p>
+      <p class="muted">Event certificates carry a serial; an online check for them is planned for this page.</p>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-h">
+      <header class="head-hang">
+        <h2 id="faq-h">Questions, answered</h2>
+      </header>
+      <div class="faq">
+        <details>
+          <summary>Who can join?</summary>
+          <p>Any current IUT student. Most members come from civil engineering, but the door isn't department-locked — an interest in the material is the requirement.</p>
+        </details>
+        <details>
+          <summary>What does membership cost?</summary>
+          <p>The chapter sets a small annual fee each year. Ask any panel member for the current figure before you register.</p>
+        </details>
+        <details>
+          <summary>What do members actually do?</summary>
+          <p>Attend seminars, compete in the olympiad and national fest, go on the technical tour, and — if you want responsibility — organise all of the above.</p>
+        </details>
+        <details>
+          <summary>Do participants get certificates?</summary>
+          <p>Yes. Certificates are issued for events and competitions, and each carries a serial so it can be checked.</p>
+        </details>
+        <details>
+          <summary>How do I hear about events first?</summary>
+          <p>Follow the chapter's Facebook, LinkedIn, and YouTube pages — announcements land there before anywhere else.</p>
+        </details>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- Ft4 · Dense colophon -->
+<footer id="colophon" class="colophon">
+  <p class="colophon-inner muted">The ACI Student Chapter at the Islamic University of Technology, Board Bazar, Gazipur, Bangladesh. Reach the chapter by <a href="#">email — address to publish</a>, or follow it on <a href="#">Facebook</a>, <a href="#">LinkedIn</a>, and <a href="#">YouTube</a>. This page is a single HTML file, set in Newsreader and IBM Plex, and it does not move on purpose. © 2026 ACI Student Chapter, IUT.</p>
+</footer>
+
+</body>
+</html>
